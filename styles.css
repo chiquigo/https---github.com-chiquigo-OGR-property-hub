@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap");
+
+:root {
+  --white: #fff;
+  --black: #1c2b2d;
+  --blue: #31326f;
+  --light-blue: #005490;
+  --color-primary: #9d0191;
+  --color-sec: #db6400;
+  --color-grey: #eee;
+  --color-dark-grey: #222831;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  color: var(--black);
+}
+
+p {
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
+img {
+  width: 100%;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Start Here */
+.product-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 5rem;
+}
+
+.product-img {
+  width: 100%;
+  padding: 0 2rem;
+}
+
+.product-desc {
+  width: 100%;
+}
+
+.img-large {
+  width: 40rem;
+  margin-bottom: 1rem;
+}
+
+/* 🔍 Property Type Filter Tabs Styling */
+.filter-tabs {
+  width: 40rem;
+}
+
+.filter-btn {
+  font-size: 1.3rem !important;
+  font-weight: 600;
+  padding: 0.4rem 1.2rem !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.filter-btn.active {
+  background-color: var(--color-dark-grey) !important;
+  color: var(--white) !important;
+}
+
+/* Thumbnail Gallery Adjustments */
+.img-small {
+  width: 40rem;
+  display: flex;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  overflow-x: auto;
+}
+
+.img-small img {
+  width: 8rem;
+  height: 8rem;
+  object-fit: cover; /* Ensures real estate images scale cleanly without stretching */
+  border: 1px solid var(--color-dark-grey);
+  border-radius: 3px;
+  margin-right: 1rem;
+  cursor: pointer;
+  flex-shrink: 0; /* Prevents images from crushing together when filtered */
+}
+
+/* Custom width alignment helper for icon list items */
+.width-fix {
+  width: 2.5rem;
+  text-align: center;
+}
+
+/* Scrollbar customization remaining intact */
+.img-small::-webkit-scrollbar {
+  height: 5px;
+  width: 2px;
+  border: 1px solid #d5d5d5;
+  background: #d5d5d5;
+}
+
+.img-small::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.img-small::-webkit-scrollbar-thumb {
+  background-color: var(--color-sec);
+  outline: 1px solid #eee;
+}
+
+@media screen and (max-width: 600px) {
+  .product-container {
+    flex-direction: column-reverse;
+  }
+
+  .img-large, .img-small, .filter-tabs {
+    width: 30rem;
+  }
+}
+
+/* Fix panel positioning and spacing overflows */
+.product-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Aligns content neatly at the top */
+  gap: 4rem;              /* Spacing between the image gallery and descriptions */
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.product-desc {
+  width: 100%;
+  display: flex;
+  flex-direction: column;  /* Stack items vertically */
+}
+
+/* Ensure FontAwesome layout icons take up identical spatial footprints */
+.width-fix {
+  width: 2.5rem;
+  text-align: center;
+  display: inline-block;
+}
